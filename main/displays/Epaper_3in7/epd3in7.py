@@ -245,7 +245,7 @@ class EPD:
 
 
     def getbuffer_optimized(self, image):
-        pb = numpy.packbits(numpy.rot90(numpy.asarray(image)))
+        pb = numpy.packbits(numpy.rot90(numpy.asarray(image), 3))
         return pb
         # works only for horizontal image
 
